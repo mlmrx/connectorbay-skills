@@ -1,0 +1,23 @@
+name: Load skills
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/sync.yml']
+permissions:
+  contents: write
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the published skills into this repository
+        run: |
+          curl -fsSL https://connectorbay.com/skills/repo.zip -o /tmp/repo.zip
+          echo "9aae8452550cae1792f4e4a027a52c44d0e7e43f47a668297423858d8fdecd92  /tmp/repo.zip" | sha256sum -c -
+          rm -rf skills plugins .claude-plugin
+          unzip -qo /tmp/repo.zip -d .
+          git config user.name "ConnectorBay"
+          git config user.email "agent@connectorbay.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Publish skills 1.1.0"
+          git push
