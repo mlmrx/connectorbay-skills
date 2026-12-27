@@ -1,0 +1,16 @@
+{
+  "name": "connectorbay",
+  "description": "Everyday skills for personal AI agents, by ConnectorBay.",
+  "owner": {
+    "name": "Unify Dynamics LLC",
+    "email": "agent@connectorbay.com"
+  },
+  "plugins": [
+    {
+      "name": "everyday-agent-skills",
+      "source": "./plugins/everyday-agent-skills",
+      "description": "29 everyday skills for bookings, inbox, travel, money, home and health, plus a free read-only library with hundreds more.",
+      "version": "1.1.0"
+    }
+  ]
+}

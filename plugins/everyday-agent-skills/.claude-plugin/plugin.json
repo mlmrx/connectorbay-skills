@@ -1,0 +1,22 @@
+{
+  "name": "everyday-agent-skills",
+  "version": "1.1.0",
+  "description": "29 everyday skills for bookings, inbox, travel, money, home and health, plus a free read-only library with hundreds more.",
+  "author": {
+    "name": "Unify Dynamics LLC",
+    "email": "agent@connectorbay.com",
+    "url": "https://connectorbay.com"
+  },
+  "homepage": "https://connectorbay.com/skills",
+  "privacyPolicyUrl": "https://connectorbay.com/skill-library/privacy",
+  "repository": "https://github.com/mlmrx/connectorbay-skills",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "skills",
+    "personal agent",
+    "travel",
+    "inbox",
+    "money",
+    "home"
+  ]
+}
